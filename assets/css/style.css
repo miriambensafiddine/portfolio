@@ -110,14 +110,14 @@ ul {
 .section-header h3 {
   display: block;
   font-family: var(--font-headings);
-  font-variation-settings: 'wght' 500;
+  font-variation-settings: 'wght' 400;
   font-size: 1rem;
   margin: 0.25rem 0 0 1rem;
 }
 
 .section-header h4 {
   display: block;
-  font-variation-settings: 'wght' 500;
+  font-variation-settings: 'wght' 400;
   font-size: 1rem;
   margin: 0 0 0 1rem;
 }

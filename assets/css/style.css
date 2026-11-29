@@ -237,6 +237,14 @@ article {
 .spacer {
   height: 400px;
 }
+/* ========================================= PROFILE SECTION ========================================= */ 
+.parallax {
+  background-image: url('/assets/img/miriam-bensafiddine-dithered_1200x1200.webp');
+  min-height: 500px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
 
 .profile-intro {
   position: relative;

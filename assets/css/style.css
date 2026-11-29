@@ -1,43 +1,64 @@
-
-* {
-  box-sizing: border-box;
-}
 :root {
   --bg-color: #f9f7f7;
   --bg-black: #2f3032;
+  --bg-dark: #222326;
   --text-color: #333333;
   --text-light: #d2d2d2;
-  --accent-color: #333333;
-  --underline-color: #1dfc009e;
+  --text-medium: #706f6f;
+  --text-dark: #222222;
+  --accent-color: #f3ffe3;
+  --underline-color: #b3faaae7;
   --grid-gap: 2rem;
+
+  --font-headings: 'Kode Mono', monospace;
+  --font-body: 'Kode Mono', monospace;
+  --lh-body: 1.6;
+  --lh-headings: 1.2;
+  --text-base: clamp(0.9375rem, 0.8807rem + 0.2841vw, 1rem);
+  --text-h4: clamp(1.1719rem, 1.044rem + 0.6392vw, 1.25rem);
+  --text-h3: clamp(1.4648rem, 1.2291rem + 1.1784vw, 1.563rem);
+  --text-h2: clamp(1.8311rem, 1.432rem + 1.9955vw, 1.953rem);
+  --text-h1: clamp(2.2888rem, 1.6441rem + 3.2239vw, 2.441rem);
 }
 
 h1 {
-  font-family: "Inter", sans-serif;
-  font-weight: 800;
-  font-style: normal;
+  font-family: var(--font-headings);
+  font-variation-settings: 'wght' 400;
+  /*font-size: clamp(1.1719rem, 1.044rem + 0.6392vw, 1.25rem);*/
+  font-size: var(--text-h1);
+  letter-spacing: -0.085em;
+  text-transform: none;
 }
-/* =========================================
-   GLOBAL STYLES & NOISE (MOBILE FIRST)
-   ========================================= */
+
+h2{
+  font-family: var(--font-headings);
+  font-variation-settings: 'wght' 400;
+  font-size: var(--text-h2);
+  letter-spacing: -0.085em;
+  text-transform: none;
+}
+p {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+}
+
 body {
   background-color: var(--bg-color);
-  color: var(--text-color);
+  color: var(--text-dark);
   font-family: "Kode Mono", monospace;
   font-weight: 400;
   font-style: normal;
   font-size: 16px;
-  font-weight: 400;
   line-height: 1.55;
   margin: 0;
   padding: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  
-  width: 100%; 
+  width: 100%;
   min-height: 100vh;
 }
+
 
 body::after {
   content: "";
@@ -72,6 +93,7 @@ body::after {
 /* =========================================
    TYPOGRAPHY & LINKS
    ========================================= */
+
 a {
   color: currentColor;
   position: relative;
@@ -95,129 +117,89 @@ ul {
   margin: 0;
 }
 
-h1 {
-  font-family: 'Inter', sans-serif;
-  font-variation-settings: 'wght' 800;
-  font-size: clamp(2.6rem, 6vw, 5rem);
-  letter-spacing: -0.04em;
-  margin: 0 0 0.5rem 0;
-  text-transform: uppercase;
-  line-height: 1;
-}
 .section-header {
-   margin:1rem 0 0.2rem 0;
-}
- .proj-role-desc{
-  margin: 0 0 0 0;
-    width: 65%;
+  margin: 1rem 0 0.2rem 0;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  padding-left: 0;
+  width: 100%;
 }
 
-.section-header h2  {
-  font-family: 'inter', sans-serif;
-  font-variation-settings: 'wght' 600;
+.proj-role-desc {
+  margin: 1rem 0 0 0;
+  max-width: 740px;
+  padding: 0 24px;
+  background-color: var(--bg-color);
+}
+
+.section-header h2 {
+  font-family: var(--font-headings);
+  font-variation-settings: 'wght' 500;
   font-size: 1rem;
-  color: var(--text-color);
-  margin-bottom:0;
+  color: #000;
   text-transform: uppercase;
   padding: 0;
-  width:100%;
-  padding-left:1rem;
+  margin: 0 0 0 1rem;
 }
 
 h3 {
- display: block;
-  font-variation-settings: 'wght' 500;
-  font-size: 1rem;
-  margin:0;
-  padding-left:1rem;
-}
-
-h4{
   display: block;
-  font-variation-settings: 'wght' 500;
-  font-size: 1rem;
-  text-align: left;
-  padding-left:1rem;
+  font-variation-settings: 'wght' 600;
+  font-size: var(--text-h3);
   
-  margin:0;
+  margin: 0;
 }
 
-.subtitle {
-  font-family: 'Inter', sans-serif;
-  font-variation-settings: 'wght' 400;
-  font-size: 1.2rem;
-  color: var(--text-color);
+h4 {
+  display: block;
+  font-variation-settings: 'wght' 600;
+  font-size: var(--text-h4);
+  text-align: left;
+  
+  margin: 0;
   text-transform: uppercase;
-  letter-spacing: 0.02em;
-  width:100%;
 }
 
 small {
   text-transform: uppercase;
   letter-spacing: 1px;
-  margin-top:2rem;
+  margin-top: 2rem;
 }
 
 .caps {
   text-transform: uppercase;
 }
 
-
-/* =========================================
-   LAYOUT STRUCTURE (MOBILE FIRST)
-   ========================================= */
 .cv-container {
   max-width: 1200px;
   min-width: 320px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--grid-gap);
 }
 
 header {
   grid-column: 1 / -1;
   margin-bottom: 3rem;
-  border-bottom: 3px solid var(--text-color);
-  padding-bottom: 1.5rem;
   width: 100%;
   max-width: 1200px;
 }
-nav{
-  margin-top:2rem;
-}
-nav ul li{
-  display:block;
-  margin-left:0;
+
+.top-list {
+  font-family: var(--font-body);
+  font-weight: 500;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  list-style: none;
+  margin-top: 24px;
 }
 
-nav ul li a{
-  display:inline-block;
-  text-transform: uppercase;
-  font-weight: 600;
- 
-  margin:auto 2rem;
-}
-
-/*
-.section {
-  display: contents; 
-}
-*/
-.section-header, .section-content, .grid-item {
+.section-header,
+.section-content,
+.grid-item {
   grid-column: 1 / -1;
-}
-
-.section-header {
-  border-top: 1px dashed #838282;
-  padding-left: 0;
-  width:100%;
-}
-
-.section-content {
-  border-top: 1px dashed #838282;
-  margin-bottom: 4rem;
-  background-color: var(--bg-color);
 }
 
 .section {
@@ -226,22 +208,165 @@ nav ul li a{
   grid-template-columns: subgrid;
 }
 
-.section-header {
-  align-self: start;
-}
-
 article {
   display: block;
   max-width: 600px;
   margin-left: auto;
   margin-right: 0;
 }
-.bg-black{
-  background-color:var(--bg-black);
-  color:var(--text-light);
-  width:100%;
+
+.bg-black {
+  background: #000000;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(249, 247, 247, 0) 100%);
+  color: var(--text-light);
 }
-.bg-white{background-color:var(--bg-color);}
+
+.bg-white {
+  background-color: var(--bg-color);
+}
+
+.bg-green {
+  background-color: var(--bg-color-green);
+}
+
+.flex {
+  display: block;
+}
+
+.spacer {
+  height: 400px;
+}
+
+.profile-intro {
+  position: relative;
+  font-size: 1em;
+  font-variation-settings: 'wght' 400;
+  line-height: 1.55;
+  align-self: flex-start;
+  letter-spacing: -0.02em;
+  padding: 0 1rem;
+  background-color: var(--bg-color);
+}
+
+.pil::after {
+  content: " →";
+  width: 10px;
+  height: 3px;
+  position: relative;
+  left: 0;
+  color: var(--underline-color);
+  font-weight: 700;
+  animation-name: myAnimation;
+  animation-direction: alternate;
+  animation-duration: 0.8s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes myAnimation {
+  from {
+    left: 0px;
+  }
+
+  to {
+    left: 6px;
+  }
+}
+
+.proj-grid {
+  display: block;
+  gap: 2rem;
+  width: 100%;
+  margin-top: 0rem;
+  margin-left: 0;
+}
+
+.proj-role-desc {
+  padding: 0rem 1rem 2rem 1rem;
+}
+
+.proj-role-desc li {
+  margin-bottom: 16px;
+}
+
+.proj-role-desc .icon {
+  margin-left: -10px;
+}
+
+.proj-role-desc-links li {
+  display: inline;
+}
+
+.proj-gallery {
+  display: block;
+  flex-direction: column;
+}
+
+.proj-gallery h4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: normal;
+  margin: 0.5rem 0;
+  font-variation-settings: 'wght' 400;
+}
+
+.proj-gallery p {
+  font-weight: normal;
+  font-variation-settings: 'wght' 400;
+}
+
+img,
+video {
+  height: auto;
+}
+
+.img-wrapper,
+.video-wrapper {
+  margin-bottom: 6rem;
+}
+
+video,
+.video-wrapper video {
+  cursor: pointer;
+}
+
+.left {
+  margin-left: 0;
+}
+
+.right {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 10rem;
+  margin-top: 6rem;
+}
+
+.bildtext {
+  font-family: 'Kode Mono', monospace;
+  font-weight: 500;
+  font-size: 0.90rem;
+  display: inline-block;
+  color: var(--text-medium);
+  padding: 0.5rem 0.5rem 1rem 0;
+  width: fit-content;
+  text-transform: uppercase;
+  position: relative;
+  line-height: 2;
+  z-index: 10;
+  pointer-events: auto;
+  align-self: center;
+  margin-top: 6rem;
+}
 
 .flex {
   display: block;

@@ -397,7 +397,7 @@ min-height: 500px;
 */
 .proj-gallery {
   display: block;
-  flex-direction: column;
+ 
   gap: 3rem;
   
   

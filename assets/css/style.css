@@ -617,7 +617,7 @@ video{
 /* =========================================
    CONTACT FORM
    ========================================= */
-#my-form {
+/*#my-form {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -691,6 +691,140 @@ video{
   font-family: 'JetBrainsMono-Semibold', monospace;
   color: var(--bg-color);
   transform: scale(1.15);
+}*/
+/* --------------------------------------------------------------------------
+   #kontakt – Kontaktformulär & statusmeddelanden
+   -------------------------------------------------------------------------- */
+
+#kontakt .contact-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+#my-form.contact-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  gap: 30px;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  font-family: var(--font-mono);
+}
+
+#my-form .form-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+
+#my-form .form-field label {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+#my-form .required-star {
+  font-size: 14px;
+  vertical-align: super;
+  margin-left: 2px;
+}
+
+#my-form input,
+#my-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  background: var(--input-bg);
+  border: 1.25px solid var(--border-color);
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  color: var(--text-primary);
+  outline: none;
+  transition: background-color 0.2s ease, border-color 0.15s ease, color 0.2s ease;
+}
+
+#my-form input {
+  height: 44px;
+  padding: 10px 20px;
+}
+
+#my-form textarea {
+  height: 100px;
+  min-height: 100px;
+  padding: 15px 20px;
+  resize: vertical;
+}
+
+#my-form input::placeholder,
+#my-form textarea::placeholder {
+  color: var(--text-placeholder);
+}
+
+#my-form input:focus,
+#my-form textarea:focus {
+  border-color: var(--border-focus);
+}
+
+#my-form .field-error {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--status-error);
+}
+
+#my-form .field-error:empty {
+  display: none;
+}
+
+#my-form .button-group {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  height: 40px;
+}
+
+#my-form .contact-submit {
+  padding: 10px 14px;
+  min-width: 122px;
+  height: 40px;
+  font-size: 20px;
+  line-height: 1;
+}
+
+#my-form .contact-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+#kontakt .fs-banner {
+  width: 100%;
+  max-width: 400px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  font-family: var(--font-mono);
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--status-success);
+}
+
+#kontakt .fs-error {
+  border-color: var(--status-error);
+  color: var(--status-error);
 }
 
 /* =========================================

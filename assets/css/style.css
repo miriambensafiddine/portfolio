@@ -6,7 +6,7 @@
   --text-light: #d2d2d2;
   --text-medium: #706f6f;
   --text-dark: #222222;
-  --accent-color: #f3ffe3;
+  --accent-color: #d4ff00;
   --underline-color: #b3faaae7;
   --grid-gap: 2rem;
 
@@ -345,13 +345,15 @@ video,
 
 .container {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   flex-direction: column;
   width: 100%;
   margin-bottom: 10rem;
   margin-top: 6rem;
 }
 
+
+  
 .bildtext {
   font-family: 'Kode Mono', monospace;
   font-weight: 500;
@@ -376,19 +378,6 @@ video,
 /* =========================================
    PROFILE SECTION
    ========================================= */
-
-
-.parallax{
-
-  background-image:url(/assets/img/miriam-bensafiddine-dithered_1200*1200.webp);
-min-height: 500px;
-  background-attachment: fixed;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
- 
-
 
 .profile-intro {
   position:relative;
@@ -561,7 +550,7 @@ min-height: 500px;
 img:not(#hand, #cursor), video {
  max-width: 100%;
   height: auto;
-  border-radius:10px;
+ 
   filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
 /*  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;*/
 }
@@ -580,16 +569,11 @@ video{
 
 .img-wrapper, 
 .video-wrapper {
-  width: 85%;
+ 
   margin-bottom:6rem;
-  border-radius: 12px 12px 12px 12px;
+
 }
-.img-wrapper-threejs{
-  width: 85%;
-  height:auto;
-  aspect-ratio: 9/ 16;
-  margin:auto;
-}
+
 .video-wrapper video {
   cursor: pointer;
 }
@@ -660,14 +644,22 @@ video{
   mask-mode: alpha;
 }
 
-.matiamlogo { background: #cac9c9;
-  margin-bottom: 2rem;
+.img-wrapper:not(.matiam-logo){
+  filter: drop-shadow(0 1px 0px rgba(0, 0, 0, 0.1)) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.1));
 }
+
+.matiam-logo {
+  width: 480px;
+  height: auto;
+  filter:unset;
+  }
+ 
 
 .livs-kakel {
   background: #ffffff;
   margin-bottom: 2rem;
 }
+
 /*
 .olmeny { background-color: #fafbe3; border-top: transparent; }
 .livsbar { color: #e8c99d; background-color: #614537; }*/
@@ -818,6 +810,261 @@ video{
   color: var(--bg-color);
   transform: scale(1.15);
 }*/
+
+/* ==========================================================================
+   SAMMANHÅLLET STILBLOCK: #profil & #kontakt (LIGHT & DARK MODE)
+   ========================================================================== */
+
+#profil,
+#kontakt {
+  --surface-bg: var(--bg-color-light, #FFFFFF);
+  --input-bg: var(--bg-color-light, #FFFFFF);
+  --border-color: #757575;
+  --border-focus: #1E1E1E;
+  --text-primary: #1E1E1E;
+  --text-secondary: #4A4A4A;
+  --text-placeholder: #B3B3B3;
+  --btn-bg: #2C2C2C;
+  --btn-text: #F5F5F5;
+  --status-error: #D32F2F;
+  --status-success: #1E1E1E;
+  --font-mono: 'Kode Mono', monospace;
+  --font-sans: 'Inter', sans-serif;
+}
+
+/* Dark Mode – via systeminställning */
+@media (prefers-color-scheme: dark) {
+
+  #profil,
+  #kontakt {
+    --surface-bg: var(--bg-color-dark, #181818);
+    --input-bg: #222222;
+    --border-color: #555555;
+    --border-focus: #F5F5F5;
+    --text-primary: #F5F5F5;
+    --text-secondary: #CCCCCC;
+    --text-placeholder: #757575;
+    --btn-bg: #F5F5F5;
+    --btn-text: #1E1E1E;
+    --status-error: #FF6B6B;
+    --status-success: #F5F5F5;
+  }
+}
+
+/* Dark Mode – via manuell klass eller data-attribut på html/body */
+html.dark #profil,
+body.dark #profil,
+html.dark-mode #profil,
+body.dark-mode #profil,
+[data-theme="dark"] #profil,
+html.dark #kontakt,
+body.dark #kontakt,
+html.dark-mode #kontakt,
+body.dark-mode #kontakt,
+[data-theme="dark"] #kontakt {
+  --surface-bg: var(--bg-color-dark, #181818);
+  --input-bg: #222222;
+  --border-color: #555555;
+  --border-focus: #F5F5F5;
+  --text-primary: #F5F5F5;
+  --text-secondary: #CCCCCC;
+  --text-placeholder: #757575;
+  --btn-bg: #F5F5F5;
+  --btn-text: #1E1E1E;
+  --status-error: #FF6B6B;
+  --status-success: #F5F5F5;
+}
+
+/* Neutraliserar globala krockar med .bg-white och .container inne i #profil & #kontakt */
+#profil .bg-white,
+#kontakt .bg-white {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#profil .container,
+#kontakt .container {
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+/* Gemensam grundstil för korten */
+#profil .profile-text,
+#profil .container-paket,
+#my-form.contact-form,
+#kontakt .fs-banner {
+  box-sizing: border-box;
+  background: var(--surface-bg);
+  /*border: 1.25px solid var(--border-color);
+  border-radius: 10px;*/
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+
+}
+
+/* Gemensam grundstil för CTA-knapparna */
+#profil .btn-paket,
+#my-form .contact-submit {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: var(--btn-bg);
+  border: 1.25px solid var(--btn-bg);
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  color: var(--btn-text);
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+#profil .btn-paket:hover,
+#my-form .contact-submit:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+#profil .btn-paket:active,
+#my-form .contact-submit:active {
+  transform: translateY(0);
+}
+
+
+/* --------------------------------------------------------------------------
+   #profil – Bild till vänster, profiltext till höger & 3 paketkolumner
+   -------------------------------------------------------------------------- */
+
+#profil .section-header {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+#profil .container.profile-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 480px) 1fr;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+#profil .img-wrapper {
+  margin-bottom: 0;
+}
+
+#profil .img-wrapper img {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  border-radius: 10px;
+  border: 1.25px solid var(--border-color);
+}
+
+#profil .profile-text {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 30px;
+  align-self: flex-start;
+}
+
+#profil .profile-intro {
+  width: auto;
+  padding: 0;
+  margin: 0;
+  background-color: transparent;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+#profil .profile-cta {
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+}
+
+/* 3-kolumns rutnät för paketen */
+#profil .paket-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  align-items: stretch;
+}
+
+#profil .container-paket {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 30px;
+  margin: 0;
+  line-height: 1.55;
+}
+
+#profil .container-paket h3 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.35;
+  padding-left: 0;
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 1.25px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+#profil .container-paket p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+#profil .container-paket .paket-sublabel {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+#profil .container-paket ul {
+  list-style: disc;
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--text-secondary);
+}
+
+#profil .container-paket ul strong {
+  color: var(--text-primary);
+}
+
+#profil .paket-footer {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+}
+
+#profil .btn-paket {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+
 /* --------------------------------------------------------------------------
    #kontakt – Kontaktformulär & statusmeddelanden
    -------------------------------------------------------------------------- */
@@ -953,477 +1200,54 @@ video{
   color: var(--status-error);
 }
 
-/* =========================================
-   FOOTER & COOKIES
-   ========================================= */
-.site-footer {
-  position: relative;
-  width: 100%; 
-  min-height: 600px;
-  overflow: hidden;
-  background-color: transparent;
-  z-index: 1; 
-}
-
-#footer-wave {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  mix-blend-mode: luminosity;
-  z-index: 1;
-}
-
-.footer-content {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-end; 
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  height: 600px;
-  padding: 2rem;
-  margin-bottom: 0;
-  pointer-events: none; /* Gör att man kan dra musen i vågen rakt igenom diven */
-  z-index: 2; /* Ligger över canvasen */
-}
-.footer-content .icon{
-  margin-bottom:5rem;
-  display:inline-block;
-}
-.footer-content p {
-  margin: 0;
-  font-variation-settings: 'wght' 400;
-  font-size: 0.70rem;
-  color: var(--text-light);
-}
-
-.footer-content a {
-  pointer-events: auto;
-}
-
-#cookie-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  background: rgba(0, 0, 0, 0.7);
-  backdrop-filter: blur(5px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  opacity: 1;
-  visibility: visible;
-  transition: opacity 0.4s ease, visibility 0.4s ease;
-}
-
-#cookie-overlay.cookie-hidden {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.cookie-modal {
-  background-image: radial-gradient(73% 147%, #EADFDF 59%, #ECE2DF 100%), radial-gradient(91% 146%, rgba(255,255,255,0.50) 47%, rgba(0,0,0,0.50) 100%);
-  background-blend-mode: screen;
-  color: #292929;
-  padding: 30px;
-  border-radius: 12px;
-  width: 90%;
-  max-width: 500px;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
-  font-family: sans-serif;
-  transform: translateY(0);
-  transition: transform 0.4s ease;
-}
-
-#cookie-overlay.cookie-hidden .cookie-modal {
-  transform: translateY(20px);
-}
-
-.cookie-modal h3 {
-  margin-top: 0;
-  font-size: 1.5rem;
-  margin-bottom: 10px;
-}
-
-.cookie-modal p {
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: #2d2c2c;
-  margin-bottom: 20px;
-}
-
-.cookie-modal a {
-  color: rgb(255, 68, 0);
+.read-more-btn {
+  min-height: 18px;
+    min-width: 48px;
+    background: #222;
+    color: #fcfdfd;
+    font-family: inherit;
+    text-transform: uppercase;
+    font-size: .70rem;
+    letter-spacing: 1px;
+    border: none;
   text-decoration: none;
-}
-
-.cookie-modal a:hover {
-  text-decoration: underline;
-}
-
-.cookie-options {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-bottom: 25px;
-}
-
-.cookie-option label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 0.95rem;
   cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.cookie-option input[type="checkbox"] {
-  width: 18px;
-  height: 18px;
-  accent-color: #0f1b28;
-  cursor: pointer;
+.read-more-btn:hover {
+  color:var(--accent-color);
+  transform: translateY(-1px);
 }
 
-.cookie-option input:disabled {
-  cursor: not-allowed;
-  opacity: 0.6;
-}
-
-.cookie-buttons {
-  display: flex;
-  gap: 15px;
-  justify-content: flex-end;
-}
-
-.cookie-buttons button {
-  font-family: 'JetBrainsMono-SemiBold', monospace;
-  padding: 10px 20px;
-  border: none;
-  border-radius: 8px;
-  font-size: 0.95rem;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-
-.btn-primary {
-  background: var(--bg-color);
-  color: var(--text-color);
-}
-
-.btn-primary:hover {
-  border: 1px solid #000000 !important;
-}
-
-.btn-secondary {
-  background: transparent;
-  color: var(--text-color);
-  border: 1px solid #555 !important;
-}
-
-.btn-secondary:hover {
-  border: 1px solid #000000 !important;
-}
-
-/* =========================================
-   DESKTOP LAYOUT (MEDIA QUERIES)
-   ========================================= */
-
-@media all and (min-width: 600px) {
-
-  .img-wrapper,
-  .video-wrapper,
-  video,
-  img {
-    max-width: 100%;
-  }
-}
-
-@media all and (max-width: 800px) {
-  .legal {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    flex-wrap: wrap;
-  }
-
-  .legal li:not(a) {
-    order: 1;
-  }
-}
-
-@media (min-width: 768px) {
-  .cv-container {
-    grid-template-columns: 1fr 4fr;
-    width: 100%;
-  }
-
-  .container {
-    display: flex;
-    justify-content: space-between;
-    flex-direction: row;
-    width: 100%;
-    margin: auto;
-  }
-
-  .matiam-logo {
-    width: 480px;
-    height: auto;
-  }
-
-  .profile-intro {
-    width: 480px;
-    align-self: flex-start;
-    letter-spacing: -0.02em;
-    padding: 0 1rem;
-  }
-
-  .profile-intro p,
-  .profile-intro span {
-    font-size: 1.1em;
-    font-variation-settings: 'wght' 400;
-    line-height: 1.55;
-  }
-
-  a {
-    text-decoration: none;
-  }
-
-  nav {
-    display: flex;
-    justify-content: flex-end;
-  }
-
-  nav ul {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-  }
-
-  header {
-    width: 100%;
-    max-width: 1200px;
-  }
-
-  nav .vertical::after {
-    content: ' | ';
-  }
-
-  h4 .vertical::after {
-    content: '';
-  }
-
-  .section-header {
-    grid-column: 1;
-    margin-top: 0;
-    padding-top: 1rem;
-    width: auto;
-    max-width: 400px;
-  }
-
-  img:not(.matiam-logo),
-  video {
-    max-width: 100%;
-    height: auto;
-    border-radius: 12px;
-  }
-
-  .social {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-  }
-
-  .item-meta {
-    align-self: center;
-    margin-top: 1rem;
-  }
-
-  .grid-item {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
-  .grid-item p {
-    width: 100%;
-    margin-top: 1rem;
-  }
-
-  .flex {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    width: 100%;
-    flex-wrap: nowrap;
-  }
-
-  .proj-role-desc ul li {
-    display: list-item;
-    margin: 0;
-    max-width: 480px;
-  }
-
-  .proj-grid {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    justify-content: flex-start;
-    margin-top: 0rem;
-  }
-
-  .proj-gallery {
-    display: block;
-  }
-
-  .img-wrapper-threejs {
-    margin: auto auto 50% auto;
-    aspect-ratio: 9 / 16;
-  }
-}
-
-
-  /* Desktop: Layout for Projects */
-  .project-header {
-    margin-top: 0;
-    border-top:1px dashed var(--text-light);
-  }
-/*
-  .proj-list,
-  .proj-role-list {
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    gap: 1.5rem;
-    align-items: baseline;
-    width: 100%;
-    flex-wrap: wrap;
-  }*/
-
-  .proj-role-desc ul li{
-    display: list-item;
-   margin:0;
-   
-    max-width:480px;
-   } 
-  
-  .proj-grid{
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    justify-content:space-around;
-    margin-top:2rem;
-  }
-
-  .proj-gallery {
-    display:block;
-  }
-  .proj-gallery >.img-wrapper, .proj-gallery >.video-wrapper {
-    width:480px;
-  }
- 
-  .img-wrapper, 
-  .video-wrapper {
-    border-radius:10px;
-  }
-  .border{
-    border:.5px solid var(--accent-color);
-  }
- 
-  .img-wrapper-threejs{
-    margin:auto auto 50% auto;
-    aspect-ratio: 9 / 16;
-  }
-
-  .hovra{
-    visibility: hidden;
-  }
-
-  #my-form {
-    max-width: 440px; 
-    margin: auto;
-  }
-}
-
-/* =========================================
-   HOVER & MOUSE EFFECTS
-   ========================================= */
-@media (hover: hover) and (pointer: fine) {
-  a {
-    text-decoration: none;
-  }
-  
-  a:not(.icon)::before {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 0px;
-    margin-top: 8px;
-    border-radius: 4px;
-    background-color: var(--underline-color);
-    bottom: 0;
-    left: 0;
-    z-index: 1;
-    transform-origin: right;
-    transform: scaleX(0);
-    transition: transform .3s ease-in-out;
-  }
-  
-  a:not(.icon):hover::before,
-  a:focus-visible:not(.icon)::before {
-    background-color: var(--underline-color);
-    height: 4px;
-    width: 100%;
-    z-index: 1;
-    transform-origin: left;
-    transform: scaleX(1);
-  }
-
-  .icon:hover {
-    transform: scale(1);
-  }
-  .hovra{
-    content: url('/assets/img/icons8-cursor-80.png');
-    width:30px;
-    height:30px;
-    margin:0 auto -0.4rem auto;
-    display: inline-block;
-  }
-  .play-btn {
-    display: none;
-  }
-  .underline{
-    text-decoration: underline;
-  }
-}
-/* Focus styles for accessibility */
-button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-  outline: 3px solid #FF7878;
+.read-more-btn:focus-visible {
+  outline: 3px solid greenyellow;
   outline-offset: 2px;
 }
+.readMore{
+   min-height: 18px;
+    min-width: 48px;
+    background: #222;
+    color: #fcfdfd;
+    font-family: inherit;
+    text-transform: uppercase;
+    font-size: .70rem;
+    letter-spacing: 1px;
+    border: none;
 
-/* Keyboard navigation */
-button:focus:not(:focus-visible),
-a:focus:not(:focus-visible) {
-  outline: none;
 }
 
-/* Mobile touch targets */
-@media (max-width: 768px) {
-  button, input, textarea {
-    min-height: 48px;
-    min-width: 48px;
-    padding: 12px 26px;
+/* --------------------------------------------------------------------------
+   Responsivitet för #profil & #kontakt
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 960px) {
+  #profil .container.profile-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
   }
-  
-  input, textarea {
-    font-size: 16px; /* Prevents zoom on iOS */
+
+  #profil .paket-grid {
+    grid-template-columns: 1fr;
   }
 }

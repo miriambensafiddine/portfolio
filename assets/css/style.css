@@ -434,14 +434,14 @@ video,
   mask-repeat: no-repeat;
   mask-mode: alpha;
 }
-
+/*
 #kornel {
   mask-image: url('/assets/img/flyer_kornel-kovacs.jpg');
   mask-size: 99% 97%;
   mask-position: -1px center;
   mask-repeat: no-repeat;
   box-shadow: none;
-}
+}*/
 
 .ascii-merch {
   background-color: #f0cdc6;

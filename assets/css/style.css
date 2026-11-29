@@ -133,31 +133,32 @@ ul {
 }
 
 .section-header h2 {
-  font-family: var(--font-headings);
-  font-variation-settings: 'wght' 500;
-  font-size: .9rem;
-  color: #000;
-  text-transform: uppercase;
-  padding: 0;
-  margin: 0 0 0 1rem;
+ font-family: var(--font-headings);
+    font-variation-settings: 'wght' 500;
+    font-size: .9rem;
+    /* color: #000; */
+    text-transform: uppercase;
+    padding: 0;
+    margin: 0 0 0 1rem;
+    letter-spacing: 2px;
 }
 
 .section-header h3 {
-  display: block;
-  font-variation-settings: 'wght' 600;
-  font-size: 1rem;
-  margin-left: 1rem;
+ display: block;
+    font-variation-settings: 'wght' 500;
+    font-size: 1rem;
+    margin-left: 1rem;
+    margin-top: 0;
+  margin-bottom:0;
 }
 
 .section-header h4 {
-  display: block;
-  font-variation-settings: 'wght' 600;
- font-size: 1rem;
-  margin-left: 1rem;
-  text-align: left;
-  
- 
-  text-transform: uppercase;
+display: block;
+    font-variation-settings: 'wght' 500;
+    font-size: 1rem;
+    margin-left: 1rem;
+    margin-top: 0;
+   margin-bottom:0;
 }
 
 small {

@@ -497,45 +497,44 @@ video{
 }
 
 
-/*
-.mattej { 
-  display:block;
-  background: url('/assets/img/matte-j_1200*1800.webp') no-repeat;
-  background-position: center;
-  background-size: 80%;
-  background-attachment: fixed;
- /* background: #cecac6; 
- margin-right:0;
-  max-width:960px;
-  height:1000px;
-}
- */
-
 .ascii-merch {
   background-color: #f0cdc6;
   aspect-ratio: 1/1; 
 }
-.m-type { margin-bottom: 2rem;
- }
+
 .m-type-mask {
-  filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.25))
-    drop-shadow(0 10px 10px rgba(0, 0, 0, 0.22));
-  margin-bottom: 2rem;
+  margin: auto;
+  max-width: 100%;
+  margin-bottom: 6rem;
+  filter: drop-shadow(0px 4.31667px 4.31667px rgba(0, 0, 0, 0.25));
+  
+  transition: all 0.7s ease-out;
 }
+
 .m-type-mask video {
-  mask-image: radial-gradient(black 53%, transparent 0%);
-  mask-size: 130%;
-  mask-position: center -50px;
+  mask-image: url('/assets/img/m-eyez_poster.webp');
+  mask-size: 90%;
+  mask-mode: alpha;
   mask-repeat: no-repeat;
   box-shadow: none;
+  mask-position: 22px 19px;
+  pointer-events: auto;
+  transition: mask-image 0.7s, mask-position 0.7s, border 0.7s, all 0.7s ease-in-out;
 }
-.m-type-mask::after{
-    content: 'm-Type — Typsnitt';
+ .paracosm-mask{
+  margin: auto;
+ max-width: 100%;
 
-    text-transform: uppercase;
-    position: absolute;
-    top: 85%;
-    left: 35%;
+ filter: drop-shadow(0px 4.31667px 4.31667px rgba(0, 0, 0, 0.25));
+ transition: all 0.7s ease-out;
+ }
+
+.paracosm-mask img{
+  mask-image: url("/assets/img/paracosm.svg");
+  mask-size: 98%;
+  mask-position: -1px center;
+  mask-repeat: no-repeat;
+  mask-mode: alpha;
 }
 
 .matiamlogo { background: #cac9c9;

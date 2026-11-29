@@ -24,8 +24,7 @@
 h1 {
   font-family: var(--font-headings);
   font-variation-settings: 'wght' 400;
-  /*font-size: clamp(1.1719rem, 1.044rem + 0.6392vw, 1.25rem);*/
-  font-size: var(--text-h1);
+  font-size: var(--text-h3);
   letter-spacing: -0.085em;
   text-transform: none;
 }
@@ -172,11 +171,12 @@ small {
 }
 
 .cv-container {
-  max-width: 1200px;
+ 
+  width:100vw;
   min-width: 320px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr;
+  display:block;
+  
 }
 
 header {
@@ -189,12 +189,7 @@ header {
 .top-list {
   font-family: var(--font-body);
   font-weight: 500;
-  display: flex;
-  flex-flow: row wrap;
-  justify-content: space-between;
-  align-items: center;
-  list-style: none;
-  margin-top: 24px;
+  display: block;
 }
 
 .section-header,
@@ -337,19 +332,7 @@ video,
   cursor: pointer;
 }
 
-.left {
-  margin-left: 0;
-}
 
-.right {
-  margin-left: auto;
-  margin-right: 0;
-}
-
-.center {
-  margin-left: auto;
-  margin-right: auto;
-}
 
 .container {
   display: flex;
@@ -443,6 +426,21 @@ video,
 /* =========================================
    PROJECT STRUCTURE
    ========================================= */
+.left {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.right {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .proj-grid {
   display: block;
   gap: 2rem;
@@ -1253,6 +1251,38 @@ body.dark-mode #kontakt,
    -------------------------------------------------------------------------- */
 
 @media (max-width: 960px) {
+.cv-container {
+    max-width: 1200px;
+    width:100vw;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.left {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.right {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.center {
+    margin-left: auto;
+    margin-right: auto;
+}
+  .top-list {
+    font-family: var(--font-body);
+    font-weight: 500;
+    display:flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    margin-top: 24px;
+}
+  
   #profil .container.profile-grid {
     grid-template-columns: 1fr;
     justify-items: center;

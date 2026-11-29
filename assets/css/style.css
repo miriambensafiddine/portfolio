@@ -1045,13 +1045,13 @@ body.dark-mode #kontakt,
   grid-template-columns: minmax(280px, 480px) 1fr;
   align-items: center;
   gap: 40px;
-  min-height: 520px;
+ /* min-height: 520px;*/
   padding: 2rem;
   margin-bottom: 50px;
   background-image: url("/assets/img/miriam-bensafiddine-dithered_1200x1200.webp");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: left center;
+ background-repeat: no-repeat;
+    background-size: cover;
+    background-position: -100px center;
 }
 
 #profil .profile-text {

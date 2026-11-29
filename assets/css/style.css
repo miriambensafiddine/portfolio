@@ -130,7 +130,6 @@ h3 {
   font-size: 1rem;
   margin:0;
   padding-left:1rem;
-  
 }
 
 h4{
@@ -142,9 +141,7 @@ h4{
   
   margin:0;
 }
-.titel-vertikal::after {
-  content:' | ';
-}
+
 .subtitle {
   font-family: 'Inter', sans-serif;
   font-variation-settings: 'wght' 400;
@@ -879,7 +876,7 @@ video{
 @media (min-width: 768px) {
   .cv-container {
     grid-template-columns: 1fr 4fr;
-    width: 100%; /* <-- DENNA RAD LÖSER PROBLEMET! */
+    width: 100%;
   }
   a {
     text-decoration: none;
@@ -944,9 +941,9 @@ video{
   img:not(#hand, #cursor), video {
     width: 100%;
     height: auto;
-     filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
  /* box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;*/
-    border-radius: 10px;
+ 
 }
   .social {
     display: flex;

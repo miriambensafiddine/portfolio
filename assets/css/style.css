@@ -1133,23 +1133,76 @@ video{
 /* =========================================
    DESKTOP LAYOUT (MEDIA QUERIES)
    ========================================= */
+
+@media all and (min-width: 600px) {
+
+  .img-wrapper,
+  .video-wrapper,
+  video,
+  img {
+    max-width: 100%;
+  }
+}
+
+@media all and (max-width: 800px) {
+  .legal {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .legal li:not(a) {
+    order: 1;
+  }
+}
+
 @media (min-width: 768px) {
   .cv-container {
     grid-template-columns: 1fr 4fr;
     width: 100%;
   }
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 100%;
+    margin: auto;
+  }
+
+  .matiam-logo {
+    width: 480px;
+    height: auto;
+  }
+
+  .profile-intro {
+    width: 480px;
+    align-self: flex-start;
+    letter-spacing: -0.02em;
+    padding: 0 1rem;
+  }
+
+  .profile-intro p,
+  .profile-intro span {
+    font-size: 1.1em;
+    font-variation-settings: 'wght' 400;
+    line-height: 1.55;
+  }
+
   a {
     text-decoration: none;
   }
-  nav{
-     display:flex;
-      justify-content: flex-end;
+
+  nav {
+    display: flex;
+    justify-content: flex-end;
   }
-  nav ul{
-    display:flex;
-    flex-direction:row;
+
+  nav ul {
+    display: flex;
+    flex-direction: row;
     justify-content: space-around;
-   
   }
 
   header {
@@ -1157,82 +1210,82 @@ video{
     max-width: 1200px;
   }
 
-  nav .vertical::after{
-    content:' | ';
+  nav .vertical::after {
+    content: ' | ';
   }
-  h4 .vertical::after{
-  content:'';
+
+  h4 .vertical::after {
+    content: '';
   }
+
   .section-header {
     grid-column: 1;
     margin-top: 0;
-    padding-top: 0;
-    width:auto;
-    max-width:400px;
-  }
-  
-  .section-header h2{
-   
-    top: 0;
-    z-index: 10;
-    background: var(--bg-color);
+    padding-top: 1rem;
+    width: auto;
+    max-width: 400px;
   }
 
-
-  .section-content {
-    grid-column: 2;
-  }
-  
-  .miriam{
-    background:url(/assets/img/miriam-bensafiddine-dithered_1200*1200.webp);
-    height: 100%;
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-  }
-
-
- 
-  .section-header h3 h4{
-    display: inline;
-  }
- 
-  img:not(#hand, #cursor), video {
-    width: 100%;
+  img:not(.matiam-logo),
+  video {
+    max-width: 100%;
     height: auto;
-    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
- /* box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;*/
- 
-}
+    border-radius: 12px;
+  }
+
   .social {
     display: flex;
     justify-content: space-between;
-    align-items: flex-end; 
+    align-items: flex-end;
   }
 
   .item-meta {
     align-self: center;
-    margin-top: 5rem;
+    margin-top: 1rem;
   }
 
   .grid-item {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
-  
+
   .grid-item p {
     width: 100%;
     margin-top: 1rem;
   }
+
   .flex {
     display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    width: 100%; /* Rättat från 768px till 100% för att undvika horisontell scroll */
-    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    flex-wrap: nowrap;
   }
-  
+
+  .proj-role-desc ul li {
+    display: list-item;
+    margin: 0;
+    max-width: 480px;
+  }
+
+  .proj-grid {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: flex-start;
+    margin-top: 0rem;
+  }
+
+  .proj-gallery {
+    display: block;
+  }
+
+  .img-wrapper-threejs {
+    margin: auto auto 50% auto;
+    aspect-ratio: 9 / 16;
+  }
+}
+
 
   /* Desktop: Layout for Projects */
   .project-header {
@@ -1270,7 +1323,7 @@ video{
     display:block;
   }
   .proj-gallery >.img-wrapper, .proj-gallery >.video-wrapper {
-    max-width:480px;
+    width:480px;
   }
  
   .img-wrapper, 

@@ -1,533 +1,1075 @@
 <!DOCTYPE html>
 <html lang="sv">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Digital Designer specialiserad på rörlig grafik, front-end-utveckling och visuell identitet. Stockholm-baserad designteknolog.">
-  <title>Miriam Bensafiddine | Digital Designer</title>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Stockholmsbaserad kreatör specialiserad på rörlig grafik, front-end-utveckling och visuell identitet.">
+    <title>Miriam Bensafiddine | Kreatör</title>
 
-  <!-- Canonical & Preconnects -->
-  <link rel="canonical" href="https://miriambensafiddine.se/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://unpkg.com">
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-  <link rel="dns-prefetch" href="https://api.formspree.io">
+    <!-- Canonical & Preconnects -->
+    <link rel="canonical" href="https://miriambensafiddine.se/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://api.formspree.io">
 
-  <!-- Favicons -->
-  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
 
-  <!-- Fonts & CSS -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kode+Mono:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/assets/css/style.css">
+    <!-- Fonts & CSS -->
+    <link rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap"
+      as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap" rel="stylesheet">
+    </noscript>
 
-  <!-- Social Sharing / Open Graph -->
-  <meta property="og:title" content="Miriam Bensafiddine | Digital Designer">
-  <meta property="og:description" content="Creative Technologist | Interactive Motion Developer baserad i Stockholm">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://miriambensafiddine.se/">
-  <meta property="og:site_name" content="Miriam Bensafiddine">
-  <meta property="og:image" content="https://miriambensafiddine.se/assets/img/miriam-bensafiddine-dithered_1200x1200.webp">
+    <style>
+      :root {
+        --bg-color: #f9f7f7;
+        --text-dark: #222222;
+        --font-body: 'Kode Mono', monospace;
+        --font-headings: 'Kode Mono', monospace;
+        --text-base: 1rem;
+        --grid-gap: 2rem;
+      }
 
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Miriam Bensafiddine | Digital Designer">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+      * {
+        box-sizing: border-box;
+      }
 
-  <!-- JSON-LD Person Schema -->
-  <script type="application/ld+json">
-  {
-    "@context": "http://schema.org",
-    "@type": "Person",
-    "name": "Miriam Bensafiddine",
-    "image": "https://miriambensafiddine.se/assets/img/miriam-bensafiddine-dithered_1200x1200.webp",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Stockholm",
-      "addressRegion": "Stockholm",
-      "addressCountry": "Sweden"
-    },
-    "sameAs": [
-      "https://www.facebook.com/miriam.bensafiddine/",
-      "https://www.instagram.com/mirimalprojects/",
-      "https://www.linkedin.com/in/miriam-bensafiddine/",
-      "https://se.pinterest.com/mirimalprojects/",
-      "https://www.youtube.com/@mirimalprojects"
-    ]
-  }
-  </script>
-</head>
+      html {
+        scroll-behavior: smooth;
+      }
 
-<body class="loading">
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
 
-<!-- SCROLLSMOOTHER -->
-<div id="smooth-wrapper">
-  <div id="smooth-content">
-    <main class="cv-container">
+      body {
+        background-color: var(--bg-color);
+        color: var(--text-dark);
+        font-family: var(--font-body);
+        font-size: 16px;
+        line-height: 1.55;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        min-height: 100vh;
+      }
 
-      <!-- HEADER -->
-      <header class="bg-green">
-        <ul class="top-list bg-white">
-          <li>
-            <h1>Miriam Bensafiddine</h1>
-          </li>
-          <li>
-            <p>Portfolio – Mina projekt</p>
-          </li>
-        </ul>
-      </header>
+      h1 {
+        font-weight: 600;
+        text-transform: uppercase;
+      }
 
-      <!-- PROFIL / OM MIG -->
-      <section class="section" id="profil">
-        <div class="section-header parallax">
-          <h2>Profil</h2>
-        </div>
-        <div class="section-content">
-          <div class="profile-intro">
-            <p>Stockholmsbaserad designer med fokus på digitala upplevelser och varumärkesidentitet.</p>
-            <p><span class="caps pil"><a href="#kontakt">Kontakt</a></span></p>
-          </div>
-        </div>
-      </section>
+      h2 {
+        font-weight: 400;
+      }
 
-      <!-- PROJEKT 1: STUDIO MATIAM -->
-      <section class="section" id="projekt" aria-label="Projekt: Studio Matiam">
-        <div class="section-header">
-          <h2>projekt</h2>
-          <h3>studio matiam</h3>
-          <h2 style="margin-top:2rem;">roll</h2>
-          <h3>Creative Lead</h3>
-          <h3>Medgrundare</h3>
-          <ul class="proj-role-desc">
-            <li><strong>Studio Matiam</strong> ”orimlig gestaltning”:</li>
-            <li>Medgrundare till designstudion Matiam, ett nystartat projekt under utveckling.</li>
-          </ul>
-        </div>
+      h2,
+      p {
+        font-family: var(--font-body);
+        font-size: var(--text-base);
+      }
 
-        <div class="section-content">
-          <div class="proj-gallery" id="studiomatiam">
-            <div class="container">
-              <div class="img-wrapper center skewElem box">
-                <img src="/assets/img/studio-matiam_580x580.png" class="matiam-logo" loading="lazy" decoding="async" width="480" height="480" alt="Studio Matiam - Logotyp">
+      p {
+        line-break: normal;
+        margin: 0;
+        padding: 0;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      a {
+        color: currentColor;
+        position: relative;
+        text-decoration: underline;
+        outline-color: #b3faaae7;
+      }
+
+      .cv-container {
+        max-width: 1200px;
+        min-width: 320px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--grid-gap);
+      }
+
+      header {
+        grid-column: 1 / -1;
+        margin-bottom: 3rem;
+        padding-bottom: 1.5rem;
+        width: 100%;
+        max-width: 1200px;
+      }
+
+      .top-list {
+        font-family: var(--font-body);
+        font-weight: 500;
+        display: flex;
+        flex-flow: column;
+        justify-content: space-between;
+        align-items: flex-start;
+        list-style: none;
+        padding-left: 16px;
+        margin-top: 24px;
+      }
+
+      .section {
+        display: grid;
+        grid-column: 1 / -1;
+        grid-template-columns: subgrid;
+      }
+
+      .section-header,
+      .section-content {
+        grid-column: 1 / -1;
+      }
+
+      .section-header {
+        margin: 1rem 0 0.2rem;
+        padding: 1rem 0;
+        width: 100%;
+      }
+
+      .section-header h2 {
+        font-family: var(--font-headings);
+        font-variation-settings: 'wght' 500;
+        font-size: 1rem;
+        color: #000;
+        text-transform: uppercase;
+        padding: 0;
+        margin: 0 0 0 1rem;
+      }
+
+      .flex {
+        display: block;
+      }
+
+      .img-wrapper {
+        min-width: 320px;
+        margin: auto;
+      }
+
+      .profile-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        align-items: start;
+      }
+
+      @media (min-width: 768px) {
+        .profile-grid {
+          grid-template-columns: 1fr 2fr;
+        }
+      }
+
+      .left {
+        margin-left: 0;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .profile-intro {
+        position: relative;
+        max-width: 740px;
+        font-size: clamp(1.1rem, 2vw, 2rem);
+        font-variation-settings: 'wght' 400;
+        line-height: 1.55;
+        margin: 0 0 3rem;
+        letter-spacing: -0.02em;
+        padding: 1rem 24px 0 16px;
+      }
+
+      #cookie-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.7);
+        backdrop-filter: blur(5px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        opacity: 1;
+        visibility: visible;
+        transition: opacity 0.4s ease, visibility 0.4s ease;
+      }
+
+      #cookie-overlay.cookie-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .cookie-modal {
+        background-image: radial-gradient(73% 147%, #eadfdf 59%, #ece2df 100%), radial-gradient(91% 146%, rgba(255,255,255,0.50) 47%, rgba(0,0,0,0.50) 100%);
+        background-blend-mode: screen;
+        color: #292929;
+        padding: 30px;
+        border-radius: 12px;
+        width: 90%;
+        max-width: 500px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        font-family: sans-serif;
+        transform: translateY(0);
+        transition: transform 0.4s ease;
+      }
+
+      #cookie-overlay.cookie-hidden .cookie-modal {
+        transform: translateY(20px);
+      }
+
+      .cookie-modal h3 {
+        margin-top: 0;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+      }
+
+      .cookie-modal p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        color: #2d2c2c;
+        margin-bottom: 20px;
+      }
+
+      .cookie-modal a {
+        color: rgb(255, 68, 0);
+        text-decoration: none;
+      }
+
+      .cookie-modal a::before {
+        display: none;
+      }
+
+      .cookie-options {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 25px;
+      }
+
+      .cookie-option label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 0.95rem;
+        cursor: pointer;
+      }
+
+      .cookie-option input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        accent-color: #0f1b28;
+        cursor: pointer;
+      }
+
+      .cookie-option input:disabled {
+        cursor: not-allowed;
+        opacity: 0.6;
+      }
+
+      .cookie-buttons {
+        display: flex;
+        gap: 15px;
+        justify-content: flex-end;
+      }
+
+      .cookie-buttons button {
+        font-family: var(--font-body);
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        cursor: pointer;
+      }
+
+      .btn-primary {
+        background: var(--bg-color);
+        color: var(--text-dark);
+      }
+
+      .btn-secondary {
+        background: transparent;
+        color: var(--text-dark);
+        border: 1px solid #555;
+      }
+
+      @media (min-width: 600px) {
+        .img-wrapper {
+          width: 480px;
+        }
+      }
+
+      @media (min-width: 601px) {
+        .top-list {
+          flex-flow: row wrap;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .cv-container {
+          grid-template-columns: 1fr 4fr;
+          width: 100%;
+        }
+
+        header {
+          width: 100%;
+          max-width: 1200px;
+        }
+
+        .section-header {
+          grid-column: 1;
+          margin-top: 0;
+          padding-top: 1rem;
+          width: auto;
+          max-width: 400px;
+        }
+
+        .section-content {
+          grid-column: 2;
+        }
+
+        .flex {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          width: 100%;
+          flex-wrap: nowrap;
+        }
+
+        .profile-intro {
+          width: 70%;
+        }
+      }
+    </style>
+
+    <link rel="preload" href="/assets/css/style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/assets/css/style.css"></noscript>
+
+    <!-- Social Sharing / Open Graph -->
+    <meta property="og:title" content="Miriam Bensafiddine | Digital Designer">
+    <meta property="og:description" content="Creative Technologist | Interactive Motion Developer baserad i Stockholm">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://miriambensafiddine.se/">
+    <meta property="og:site_name" content="Miriam Bensafiddine">
+    <meta property="og:image"
+      content="https://miriambensafiddine.se/assets/img/miriam-bensafiddine-dithered_1200x1200.webp">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Miriam Bensafiddine | Digital Designer">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+    <!-- JSON-LD Person Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "http://schema.org",
+        "@type": "Person",
+        "name": "Miriam Bensafiddine",
+        "image": "https://miriambensafiddine.se/assets/img/miriam-bensafiddine-dithered_1200x1200.webp",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Stockholm",
+          "addressRegion": "Stockholm",
+          "addressCountry": "Sweden"
+        },
+        "sameAs": [
+          "https://www.facebook.com/miriam.bensafiddine/",
+          "https://www.instagram.com/mirimalprojects/",
+          "https://www.linkedin.com/in/miriam-bensafiddine/",
+          "https://se.pinterest.com/mirimalprojects/",
+          "https://www.youtube.com/@mirimalprojects"
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="smooth-wrapper">
+      <div id="smooth-content">
+        <main class="cv-container bg-green">
+          <header class="bg-green">
+            <ul class="top-list bg-white">
+              <li>
+                <h1>Miriam Bensafiddine</h1>
+              </li>
+              <li>
+                <p>Portfolio</p>
+              </li>
+              <li>
+                <p>Projekt i urval</p>
+              </li>
+            </ul>
+          </header>
+
+          <!-- PROFIL / OM MIG -->
+          <section class="section" id="profil">
+            <div class="section-header" data-aos="fade-up" data-aos-duration="800">
+              <div class="bg-white">
+                <h2>om mig</h2>
               </div>
-              <span class="bildtext">studio matiam</span>
             </div>
 
-            <div class="container">
-              <span class="bildtext">typsnitt "M-type"</span>
-              <div class="video-wrapper skewElem box m-type-mask right">
-                <video muted playsinline loop preload="none" width="480" height="480" poster="/assets/img/m-eyez_poster.webp" title="Typsnitt M-type animation" aria-hidden="true">
-                  <source src="/assets/mov/m-eyez.mp4" type="video/mp4">
-                </video>
+            <div class="section-content">
+              <div class="container profile-grid">
+                <div class="spacer" style="max-width:500px;"></div>
+                <div class="bg-white profile-text" data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-in-out-back">
+                  <p class="profile-intro">
+                    <strong>Stockholmsbaserad designer med fokus på digitala upplevelser och varumärkesidentitet.</strong>
+                  </p>
+                  <p><span class="cta-profile pil"><a href="#kontakt">Kontakt</a></span></p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="spacer bg-white"></div>
+
+          <!-- Projekt 1: Studio Matiam -->
+          <section class="section" id="projekt" aria-label="Projekt: Studio Matiam">
+            <div class="section-header" data-aos="fade-up" data-aos-duration="1200">
+              <h2>projekt</h2>
+              <h3>studio matiam</h3>
+              <h2 style="margin-top:2rem;">roll</h2>
+              <h3>Creative Lead</h3>
+              <h3>Medgrundare</h3>
+              <ul class="proj-role-desc" data-aos="fade-up" data-aos-duration="1200" data-aos-easing="ease-in-out-back">
+                <li><strong>Studio Matiam</strong> ”orimlig gestaltning”:
+                  <span id="dots-studiomatiam">...</span><span id="more-studiomatiam" style="display:none;">
+                    Medgrundare till designstudion Matiam, ett nystartat projekt under utveckling.
+                  </span>
+                </li>
+                <li><button type="button" onclick="toggleProjectReadMore('studiomatiam')" id="myBtn-studiomatiam" class="read-more-btn">Läs mer</button></li>
+              </ul>
+            </div>
+
+            <div class="section-content">
+              <div class="proj-gallery" id="studiomatiam">
+                <div class="container">
+                  <div class="img-wrapper center" data-aos="fade-up" data-aos-duration="1400" data-aos-easing="ease-in-out">
+                    <img src="/assets/img/studio-matiam_580x580.png" class="matiam-logo" loading="lazy" decoding="async" width="480" height="480" alt="Studio Matiam - Logotyp">
+                  </div>
+                  <span class="bildtext">studio matiam - orimlig gestaltning</span>
+                </div>
+
+                <div class="container">
+                  <div class="video-wrapper m-type-mask right" data-aos="fade-down" data-aos-duration="1400">
+                    <video muted playsinline loop preload="metadata" width="480" height="480" poster="/assets/img/m-eyez_poster.webp" title="Typsnitt M-type animation" aria-hidden="true">
+                      <source src="/assets/mov/m-eyez.mp4" type="video/mp4">
+                    </video>
+                    <span class="bildtext">typsnitt "M-type"</span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="img-wrapper left paracosm-mask" data-aos="fade-right" data-aos-duration="1600" data-aos-easing="ease-in-out-back">
+                    <img src="/assets/img/paracosm.svg" loading="lazy" decoding="async" width="480" height="480" alt="Mönstret heter Paracosm">
+                    <span class="bildtext" title="Mönsterdesign" data-aos-duration="1800" data-aos="fade-left" data-aos-easing="ease-in-out-back">
+                      ‘Paracosm’ Mönsterdesign © Studio Matiam
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="spacer"></div>
+
+          <!-- Projekt 2: Gökbot -->
+          <section class="section bg-white" id="gokbot">
+            <div class="section-header" data-aos="fade-up" data-aos-duration="800" data-aos-easing="ease-in-out">
+              <div class="bg-white">
+                <h2 data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-in-out">Projekt</h2>
+                <h3>Gökbot</h3>
+
+                <h2 data-aos="fade-up" data-aos-duration="1200" data-aos-easing="ease-in-out" style="margin-top:2rem;">roll</h2>
+                <h3>Webbutvecklare</h3>
+                <h3>Digital Designer</h3>
+                <h3>Visuell kommunikatör</h3>
+                <ul class="proj-role-desc" data-aos="fade-up" data-aos-duration="1200" data-aos-easing="ease-in-out">
+                  <li>Jag utvecklade och lanserade en responsiv webbplats med ett dynamiskt, GSAP-drivet bildgalleri och kontaktformulär.<br><br>
+                    Mina huvudsakliga arbetsuppgifter omfattade<span id="dots-gokbot">...</span><span id="more-gokbot" style="display:none;">
+                      <br><br>
+                      Kodstruktur, prestandaoptimering, tillgänglighet och versionshantering via Git/GitHub.<br><br>
+                      Produktion av visuellt material och rörlig bild för digitala kanaler.
+                    </span>
+                  </li>
+                  <li><button type="button" onclick="toggleProjectReadMore('gokbot')" id="myBtn-gokbot" class="read-more-btn">Läs mer</button></li>
+                </ul>
               </div>
             </div>
 
-            <div class="container">
-              <div class="img-wrapper left paracosm-mask skewElem box">
-                <img src="/assets/img/paracosm.svg" loading="lazy" decoding="async" width="480" height="480" alt="Mönstret heter Paracosm">
+            <div class="section-content bg-white">
+              <div class="proj-gallery">
+                <div class="container">
+                  <div class="video-wrapper sthlm" data-aos="fade-left" data-aos-duration="1200" data-aos-easing="ease-in-out">
+                    <video muted playsinline loop preload="metadata" width="480" height="480" title="Gökbot - STHLM Inkasso">
+                      <source src="/assets/mov/sthlm-inkasso_gokbot.webm" type="video/webm">
+                    </video>
+                    <span class="bildtext">sthlm inkasso | Gökbot</span>
+                  </div>
+                </div>
+
+                <div class="container border">
+                  <div class="video-wrapper right" data-aos="zoom-in" data-aos-duration="1200">
+                    <video preload="metadata" width="480" height="854" style="aspect-ratio: 9/16;" muted playsinline loop>
+                      <source src="/assets/mov/tokkusten.webm" type="video/webm">
+                    </video>
+                    <span class="bildtext">digital poster</span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="img-wrapper left" data-aos="fade-up" data-aos-duration="1400">
+                    <img src="/assets/img/matte-j_500x750.webp" width="480" height="750" decoding="async" alt="Gökbot - Matte J">
+                    <span class="bildtext"><a href="https://matte-j.se">matte-j.se</a></span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="video-wrapper right" data-aos="slide-up" data-aos-duration="1600" data-aos-easing="ease-in-out">
+                    <video preload="metadata" width="480" height="480" muted playsinline loop>
+                      <source src="/assets/mov/sthlm-inkasso_merch.webm" type="video/webm">
+                    </video>
+                    <span class="bildtext">STHLM Inkasso | ASCII merch</span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="video-wrapper left" data-aos="slide-right" data-aos-duration="1600" data-aos-easing="ease-in-out">
+                    <video preload="metadata" width="480" height="480" muted playsinline loop>
+                      <source src="/assets/mov/rajm-640w.webm" type="video/webm">
+                    </video>
+                    <span class="bildtext">Jansonligan | Östblockarn</span>
+                  </div>
+                </div>
               </div>
-              <span class="bildtext" title="Mönsterdesign">‘Paracosm’ Mönsterdesign © Studio Matiam</span>
             </div>
-          </div>
-        </div>
-      </section>
+          </section>
 
-      <!-- PROJEKT 2: GÖKBOT -->
-      <section class="section" id="gokbot">
-        <div class="section-header">
-          <h2>Projekt</h2>
-          <h3>Gökbot</h3>
-          <h2>Roll</h2>
-          <h4>Webbutvecklare</h4>
-          <h4>Digital Designer</h4>
+          <div class="spacer"></div>
 
-          <ul class="proj-role-desc">
-            <li>Jag utvecklade och lanserade en responsiv webbplats med ett dynamiskt, GSAP-drivet bildgalleri och kontaktformulär.<br><br>
-              Arbetsuppgifter omfattade<span id="dots-gokbot">...</span><span id="more-gokbot" style="display:none;">
-                <br><br>
-                Kodstruktur, prestandaoptimering, tillgänglighet och versionshantering via Git/GitHub.<br><br>
-                Produktion av visuellt material och rörlig bild för digitala kanaler.
-              </span>
-            </li>
-            <li><button type="button" onclick="toggleProjectReadMore('gokbot')" id="myBtn-gokbot" class="read-more-btn">Läs mer</button></li>
-          </ul>
-        </div>
+          <!-- Projekt 3: LIVS -->
+          <section class="section" id="livs">
+            <div class="section-header" data-aos="fade-up" data-aos-duration="1200">
+              <div class="bg-white">
+                <h2 data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-in-out">Projekt</h2>
+                <h3>LIVS ölbar & matsal</h3>
 
-        <div class="section-content">
-          <div class="proj-gallery">
-            <div class="video-wrapper skewElem box left">
-              <video muted playsinline loop>
-                <source src="/assets/mov/sthlm-inkasso_gokbot.webm" type="video/webm">
-              </video>
-              <p class="bildtext"><a href="https://open.spotify.com/artist/0LUyoyvvvUcs6fNHmdexlF?si=Ykj8dvyJTsiLh3pXY2FVdQ" title="STHLM INKASSO på Spotify" rel="noopener noreferrer" target="_blank">Sthlm inkasso</a> + Gökbot</p>
+                <h2 data-aos="fade-up" data-aos-duration="1200" data-aos-easing="ease-in-out" style="margin-top:2rem;">Roll</h2>
+                <h3>Medgrundare</h3>
+                <h3>Creative Director</h3>
+                <h3>Visuell kommunikatör</h3>
+                <ul class="proj-role-desc" data-aos="fade-up" data-aos-duration="1400" data-aos-easing="ease-in-out">
+                  <li>Jag formade LIVS ölbar & matsal från grundidé till en levande, modern bistro och kulturell mötesplats<span id="dots-livs">...</span><span id="more-livs" style="display:none;"> genom att designa varumärkesidentiteten, den konceptuella inredningen och den digitala närvaron.
+                      <br><br>
+                      Planerade och genomförde ett kurerat program av konstutställningar och musikevenemang som etablerade ett starkt community och hög lokal lojalitet.
+                      <br><br>
+                      När pandemin slog till krävdes agil problemlösning och en snabb omställning till takeaway, lunchöppet och kvartersnära erbjudanden.
+                    </span>
+                  </li>
+                  <li><button type="button" onclick="toggleProjectReadMore('livs')" id="myBtn-livs" class="read-more-btn">Läs mer</button></li>
+                </ul>
+              </div>
             </div>
 
-            <div class="img-wrapper skewElem box right">
-              <img src="/assets/img/matte-j_500x750.webp" width="480" height="750" decoding="async" alt="Gökbot - Matte J">
-              <p class="bildtext">Gökbot - Matte J</p>
+            <div class="section-content">
+              <div class="proj-gallery">
+                <div class="container">
+                  <div class="img-wrapper left" data-aos="flip-down" data-aos-duration="1200" data-aos-easing="ease-in-out">
+                    <img src="/assets/img/livsbar_640w.webp" loading="lazy" decoding="async" width="640" height="457" alt="Interiör">
+                    <span class="bildtext" title="Oberoende sortiment av Hantverksöl och Naturvin">
+                      LIVS Öl- & Vinbar
+                    </span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="img-wrapper right" data-aos="fade-up" data-aos-duration="1400">
+                    <img src="/assets/img/livs_matsal_736x552.jpg" loading="lazy" decoding="async" width="736" height="552" alt="LIVS matsal / Chambre Separée">
+                    <span class="bildtext" title="Chambre Separée">LIVS matsal</span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="img-wrapper left" data-aos="fade-up" data-aos-duration="1600" data-aos-easing="ease-in-out">
+                    <img src="/assets/img/flyer_kornel-kovacs.webp" width="500" height="499" id="kornel"
+                      alt="En färgglad grafisk illustration föreställande Kornel Kovacs sittandes på en stol med ryggen mot åskådaren">
+                    <span class="bildtext" title="flyer">Flyer design</span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="video-wrapper right" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out">
+                    <video muted playsinline loop preload="metadata" width="480" height="480" title="LIVS söker kock">
+                      <source src="/assets/mov/kock.webm" type="video/webm">
+                    </video>
+                    <span class="bildtext">Social Media annons</span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="img-wrapper left" data-aos="fade-up" data-aos-duration="2000" data-aos-easing="ease-in-out">
+                    <img src="/assets/img/fatol_480x600.jpg" loading="lazy" decoding="async" width="480" height="600" alt="Öl på fat - Menydesign">
+                    <span class="bildtext">Menydesign</span>
+                  </div>
+                </div>
+
+                <div class="container">
+                  <div class="video-wrapper right" data-aos="fade-down" data-aos-duration="2100">
+                    <video muted playsinline loop preload="metadata" width="480" height="480" title="D e luuunch...">
+                      <source src="/assets/mov/livs-lunch-640w.webm" type="video/webm">
+                    </video>
+                    <span class="bildtext">social media Annons</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="spacer"></div>
+
+          <!-- KONTAKT -->
+          <section class="section" id="kontakt">
+            <div class="section-header">
+              <div class="bg-white">
+                <h2>kontakt</h2>
+              </div>
             </div>
 
-            <div class="video-wrapper skewElem box left">
-              <video preload="none" width="480" height="480" muted playsinline loop class="ascii-merch">
-                <source src="/assets/mov/sthlm-inkasso_merch.webm" type="video/webm">
-              </video>
-              <p class="bildtext">STHLM Inkasso | ASCII merch</p>
+            <div class="section-content">
+              <div class="container">
+                <div class="contact-wrapper" data-aos="slide-down" data-aos-duration="1600" data-aos-easing="ease-in-out">
+                  <div class="fs-banner fs-success" data-fs-success style="display: none">
+                    Tack för ditt meddelande! Jag återkommer så snart som möjligt.
+                  </div>
+
+                  <div class="fs-banner fs-error" data-fs-error style="display: none">
+                    Oj, något gick fel. Kontrollera dina uppgifter och försök igen.
+                  </div>
+
+                  <form id="my-form" class="contact-form" action="https://formspree.io/f/xojzoydw" method="POST">
+                    <div class="form-field" role="group" aria-labelledby="name-label">
+                      <label for="name" id="name-label">
+                        Namn<span aria-label="required" class="required-star">*</span>
+                      </label>
+                      <input type="text" id="name" name="name" placeholder="Ditt namn" autocomplete="name" required
+                        aria-describedby="name-error" data-fs-field>
+                      <span id="name-error" class="field-error" data-fs-error="name" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-field" role="group" aria-labelledby="email-label">
+                      <label for="email" id="email-label">
+                        E-post<span aria-label="required" class="required-star">*</span>
+                      </label>
+                      <input type="email" id="email" name="email" placeholder="din@epost.se" autocomplete="email" required
+                        aria-describedby="email-error" data-fs-field>
+                      <span id="email-error" class="field-error" data-fs-error="email" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-field" role="group" aria-labelledby="message-label">
+                      <label for="message" id="message-label">
+                        Meddelande<span aria-label="required" class="required-star">*</span>
+                      </label>
+                      <textarea id="message" name="message" placeholder="Skriv ditt meddelande..." required
+                        aria-describedby="message-error" data-fs-field></textarea>
+                      <span id="message-error" class="field-error" data-fs-error="message" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <div class="button-group">
+                      <button type="submit" data-fs-submit-btn class="btn-a contact-submit">
+                        <span>Skicka</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                          <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
             </div>
+          </section>
+        </main>
 
-            <div class="video-wrapper jansonligan skewElem box right">
-              <video preload="none" width="480" height="480" muted playsinline loop>
-                <source src="/assets/mov/rajm-640w.webm" type="video/webm">
-              </video>
-              <p class="bildtext">Jansonligan | Östblockarn</p>
-            </div>
-          </div>
-        </div>
-      </section>
+        <!-- FOOTER -->
+        <footer class="site-footer">
+          <canvas id="footer-wave" resize="true"></canvas>
+          <div class="footer-content">
+            <section class="section">
+              <div class="section-header" data-aos="fade-up" data-aos-duration="800">
+                <h2 class="bg-black">socialt</h2>
+              </div>
 
-      <!-- PROJEKT 3: LIVS -->
-      <section class="section" id="livs">
-        <div class="section-header">
-          <div class="bg-white">
-            <h2>Projekt</h2>
-            <h3>LIVS ölbar &amp; matsal</h3>
+              <div class="section-content social">
+                <article class="grid-item">
+                  <div class="item-meta">
+                    <div class="role">
+                      <a href="https://www.facebook.com/miriam.bensafiddine/" title="Besök Facebook"
+                        aria-label="Miriam på Facebook - öppnas i nytt fönster" rel="noopener noreferrer"
+                        target="_blank">facebook</a>
+                    </div>
+                  </div>
+                </article>
 
-            <h2 style="margin-top:2rem;">Roll</h2>
-            <h3>Medgrundare</h3>
-            <h3>Creative Director</h3>
-            <h3>Visuell kommunikatör</h3>
-            <ul class="proj-role-desc">
-              <li>Jag tog LIVS ölbar &amp; matsal från grundidé till en levande, modern bistro och kulturell mötesplats<span id="dots-livs">...</span><span id="more-livs" style="display:none;"> genom att designa varumärkesidentiteten, den konceptuella inredningen och den digitala närvaron.
-                <br><br>
-                Planerade och genomförde ett kurerat program av konstutställningar och musikevenemang som etablerade ett starkt community och hög lokal lojalitet.
-                <br><br>
-                När pandemin slog till krävdes agil problemlösning och en snabb omställning till takeaway, lunchöppet och kvartersnära erbjudanden.</span></li>
-              <li><button type="button" onclick="toggleProjectReadMore('livs')" id="myBtn-livs" class="read-more-btn">Läs mer</button></li>
+                <article class="grid-item">
+                  <div class="item-meta">
+                    <div class="role">
+                      <a href="https://www.instagram.com/mirimalprojects/" title="Besök Instagram"
+                        aria-label="Miriam på Instagram - öppnas i nytt fönster" rel="noopener noreferrer"
+                        target="_blank">instagram</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="grid-item">
+                  <div class="item-meta">
+                    <div class="role">
+                      <a href="https://www.linkedin.com/in/miriam-bensafiddine/" rel="noopener noreferrer"
+                        target="_blank" title="LinkedIn" aria-label="Besök min LinkedIn">linkedin</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="grid-item">
+                  <div class="item-meta">
+                    <div class="role">
+                      <a href="https://se.pinterest.com/mirimalprojects/" rel="noopener noreferrer" target="_blank"
+                        title="Pinterest" aria-label="Besök min Pinterest">pinterest</a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <ul class="legal">
+              <li><a href="/villkor/anvandarvillkor_terms-of-use.txt">Användarvillkor</a></li>
+              <li><a href="/villkor/cookie-policy.txt">Kakor</a></li>
+              <li><a href="/villkor/integritetspolicy_privacy-policy.txt">Integritetspolicy</a></li>
+              <li>© 2026 Miriam Bensafiddine</li>
             </ul>
           </div>
-        </div>
+        </footer>
+      </div>
+    </div>
 
-        <div class="section-content">
-          <div class="proj-gallery">
-            <div class="img-wrapper skewElem box" style="margin-top:2rem;">
-              <img src="/assets/img/livsbar_640w.webp" loading="lazy" decoding="async" width="640" height="457" alt="LIVS Öl &amp; Vinbar - Interiör">
-              <p class="bildtext" title="Oberoende sortiment av Hantverksöl och Naturvin">
-                <span>LIVS Öl- &amp; Vinbar</span>
-              </p>
-            </div>
-
-            <div class="img-wrapper skewElem box">
-             <img src="/assets/img/livs_matsal_736x552.jpg" loading="lazy" decoding="async" width="736" height="552" alt="LIVS matsal / Chambre Separée">
-              <p class="bildtext" title="Chambre Separée">LIVS matsal</p>
-            </div>
-
-            <div class="video-wrapper skewElem box">
-              <video muted playsinline loop preload="none" width="480" height="480">
-                <source src="/assets/mov/kock.webm" type="video/webm">
-              </video>
-              <p class="bildtext">LIVS söker säker KOCK</p>
-            </div>
-
-            <div class="img-wrapper skewElem box">
-              <img src="/assets/img/fatol_480x600.jpg" loading="lazy" decoding="async" width="480" height="600" alt="Öl på fat - Menydesign">
-              <p class="bildtext">Menydesign</p>
-            </div>
-
-            <div class="video-wrapper lunchreklam skewElem box">
-              <video muted playsinline loop preload="none" width="480" height="480">
-                <source src="/assets/mov/livs-lunch-640w.webm" type="video/webm">
-              </video>
-              <p class="bildtext">'D e luuunch...'</p>
-            </div>
+    <!-- COOKIE BANNER -->
+    <div id="cookie-overlay" class="cookie-hidden">
+      <div class="cookie-modal">
+        <h3>Vi värnar om din integritet</h3>
+        <p>Vi använder cookies för att webbplatsen ska fungera optimalt och för att samla in anonymiserad statistik. Du
+          kan själv välja vilka typer av cookies du vill tillåta. Läs mer i vår
+          <a href="/villkor/integritetspolicy_privacy-policy.txt">Integritetspolicy</a>,
+          <a href="/villkor/anvandarvillkor_terms-of-use.txt">Användarvillkor</a> och
+          <a href="/villkor/cookie-policy.txt">Cookie-policy</a>.
+        </p>
+        <div class="cookie-options">
+          <div class="cookie-option">
+            <label>
+              <input type="checkbox" checked disabled>
+              <span>Nödvändiga [För en fungerande sida]</span>
+            </label>
+          </div>
+          <div class="cookie-option">
+            <label>
+              <input type="checkbox" id="cookie-analytics">
+              <span>Analys & Prestanda [Google Analytics]</span>
+            </label>
+          </div>
+          <div class="cookie-option">
+            <label>
+              <input type="checkbox" id="cookie-youtube">
+              <span>Tredjepart [Inbäddade YouTube-klipp]</span>
+            </label>
           </div>
         </div>
-      </section>
 
-      <!-- KONTAKT -->
-      <section class="section" id="kontakt">
-        <div class="section-header">
-          <h2>Kontakt</h2>
+        <div class="cookie-buttons">
+          <button type="button" id="cookie-accept-all" class="btn-primary">Godkänn alla</button>
+          <button type="button" id="cookie-save-prefs" class="btn-secondary">Spara mina val</button>
         </div>
-
-        <div class="section-content">
-          <article class="grid-item">
-            <div class="item-meta">
-              <div data-fs-success style="display:none;">Tack för ditt meddelande! Jag återkommer så snart som möjligt.</div>
-              <div data-fs-error style="display:none;">Oj, något gick fel. Kontrollera dina uppgifter och försök igen.</div>
-
-              <form id="my-form" action="https://formspree.io/f/xojzoydw" method="POST">
-                <div class="form-group" role="group" aria-labelledby="email-label">
-                  <label for="email" id="email-label">E-post <span aria-label="required">*</span></label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    required
-                    aria-describedby="email-error email-hint"
-                    data-fs-field
-                  />
-                  <small style="margin:0;font-size:.75rem;" id="email-hint">Vi delar aldrig din e-post</small>
-                  <span id="email-error" data-fs-error="email" role="alert" aria-live="polite"></span>
-
-                  <label for="message">Meddelande <span aria-label="required">*</span></label>
-                  <textarea id="message" name="message" required data-fs-field></textarea>
-                  <span data-fs-error="message"></span>
-
-                  <button type="submit" data-fs-submit-btn>Skicka</button>
-                </div>
-              </form>
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="site-footer">
-      <canvas id="footer-wave" resize="true"></canvas>
-
-      <div class="footer-content">
-        <p class="flex">
-          <span>
-            <a href="https://se.pinterest.com/mirimalprojects/" rel="noopener noreferrer" target="_blank" class="icon icon-pinterest" title="Pinterest" aria-label="Besök min Pinterest" style="filter:invert(1)"></a>
-            <a href="https://www.instagram.com/mirimalprojects/" class="icon icon-instagram" title="Besök Instagram" aria-label="Miriam på Instagram - öppnas i nytt fönster" rel="noopener noreferrer" target="_blank" style="filter:invert(1)"></a>
-          </span>
-        </p>
-
-        <p style="text-align:right;">© 2026 Miriam Bensafiddine. All rights reserved.</p>
-      </div>
-    </footer>
-
-  </div> <!-- /#smooth-content -->
-</div> <!-- /#smooth-wrapper -->
-
-<!-- COOKIE BANNER -->
-<div id="cookie-overlay" class="cookie-hidden">
-  <div class="cookie-modal">
-    <h3>Vi värnar om din integritet</h3>
-    <p>Vi använder cookies för att webbplatsen ska fungera optimalt och för att samla in anonymiserad statistik. Du kan själv välja vilka typer av cookies du vill tillåta. Läs mer i vår <a href="villkor/integritetspolicy_privacy-policy.txt">Integritetspolicy</a>, <a href="villkor/anvandarvillkor_terms-of-use.txt">Användarvillkor</a> och <a href="villkor/cookie-policy.txt">Cookie-policy</a>.</p>
-
-    <div class="cookie-options">
-      <div class="cookie-option">
-        <label>
-          <input type="checkbox" checked disabled>
-          <span>Nödvändiga [För en fungerande sida]</span>
-        </label>
-      </div>
-      <div class="cookie-option">
-        <label>
-          <input type="checkbox" id="cookie-analytics">
-          <span>Analys &amp; Prestanda [Google Analytics]</span>
-        </label>
-      </div>
-      <div class="cookie-option">
-        <label>
-          <input type="checkbox" id="cookie-youtube">
-          <span>Tredjepart [Inbäddade YouTube-klipp]</span>
-        </label>
       </div>
     </div>
 
-    <div class="cookie-buttons">
-      <button type="button" id="cookie-accept-all" class="btn-primary">Godkänn alla</button>
-      <button type="button" id="cookie-save-prefs" class="btn-secondary">Spara mina val</button>
-    </div>
-  </div>
-</div>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const btnAcceptAll = document.getElementById("cookie-accept-all");
+        const btnSavePrefs = document.getElementById("cookie-save-prefs");
+        const cbAnalytics = document.getElementById("cookie-analytics");
+        const cbYoutube = document.getElementById("cookie-youtube");
+        const overlay = document.getElementById("cookie-overlay");
 
-<!-- EXTERNA BIBLIOTEK -->
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollSmoother.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollToPlugin.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/paper.js/0.12.17/paper-full.min.js"></script>
-<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+        const cookieConsent = localStorage.getItem("userCookieConsent");
 
-<!-- COOKIE CONSENT LOGIK -->
-<script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const overlay = document.getElementById("cookie-overlay");
-    const btnAcceptAll = document.getElementById("cookie-accept-all");
-    const btnSavePrefs = document.getElementById("cookie-save-prefs");
-    const cbAnalytics = document.getElementById("cookie-analytics");
-    const cbYoutube = document.getElementById("cookie-youtube");
-
-    const cookieConsent = localStorage.getItem("userCookieConsent");
-
-    if (!cookieConsent) {
-      if (overlay) overlay.classList.remove("cookie-hidden");
-    } else {
-      try {
-        const consentObj = JSON.parse(cookieConsent);
-        applyConsent(consentObj);
-      } catch (e) {
-        console.error("Kunde inte läsa cookie consent", e);
-      }
-    }
-
-    function saveConsent(analytics, youtube) {
-      const consentObj = { necessary: true, analytics, youtube };
-      localStorage.setItem("userCookieConsent", JSON.stringify(consentObj));
-      if (overlay) overlay.classList.add("cookie-hidden");
-      applyConsent(consentObj);
-    }
-
-    if (btnAcceptAll) btnAcceptAll.addEventListener("click", () => saveConsent(true, true));
-    if (btnSavePrefs) btnSavePrefs.addEventListener("click", () => saveConsent(cbAnalytics.checked, cbYoutube.checked));
-
-    function applyConsent(consentObj) {
-      if (consentObj.analytics) console.log("Analytics godkänt");
-      if (consentObj.youtube) console.log("YouTube godkänt");
-    }
-  });
-</script>
-
-<!-- PAPER.JS CANVAS ANIMATION -->
-<script>
-  fetch("/assets/js/footer-wave.js")
-    .then(function (response) {
-      if (!response.ok) {
-        throw new Error(
-          "Could not load the footer animation: " + response.status,
-        );
-      }
-      return response.text();
-    })
-    .then(function (code) {
-      var canvas = document.getElementById("footer-wave");
-      if (!canvas) {
-        throw new Error("Footer animation canvas was not found.");
-      }
-      var scope = new paper.PaperScope();
-      scope.setup(canvas);
-      paper.PaperScript.execute(code, scope, {
-        url: new URL("/assets/js/footer-wave.js", window.location.href)
-          .href,
-      });
-    })
-    .catch(function (error) {
-      console.error("Could not initialize the footer animation.", error);
-    });
-</script>
-
-<!-- READ MORE + SCROLLTRIGGER REFRESH -->
-<script>
-  function toggleProjectReadMore(section) {
-    var dots = document.getElementById("dots-" + section);
-    var moreText = document.getElementById("more-" + section);
-    var btnText = document.getElementById("myBtn-" + section) ||
-      document.getElementById("myBtn-" + section + "2");
-
-    if (!dots || !moreText || !btnText) return;
-
-    if (dots.style.display === "none") {
-      dots.style.display = "inline";
-      btnText.innerHTML = "Läs mer";
-      moreText.style.display = "none";
-    } else {
-      dots.style.display = "none";
-      btnText.innerHTML = "Läs mindre";
-      moreText.style.display = "inline";
-    }
-
-    if (window.ScrollTrigger) {
-      requestAnimationFrame(() => ScrollTrigger.refresh());
-    }
-  }
-</script>
-
-<!-- GSAP, SCROLLTRIGGER & FORMSPREE -->
-<script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reducedMotion) return;
-
-    if (window.gsap && window.ScrollTrigger && window.ScrollSmoother) {
-      const plugins = [ScrollTrigger, ScrollSmoother];
-      if (window.ScrollToPlugin) plugins.push(ScrollToPlugin);
-      gsap.registerPlugin(...plugins);
-
-      ScrollSmoother.create({
-        wrapper: "#smooth-wrapper",
-        content: "#smooth-content",
-        smooth: 1,
-        effects: true,
-        smoothTouch: 0.1
-      });
-
-      gsap.set(".skewElem", { transformOrigin: "right center", force3D: true });
-
-      const proxy = { skew: 0 };
-      const skewSetter = gsap.quickSetter(".skewElem", "skewY", "deg");
-      const clamp = gsap.utils.clamp(-3, 3);
-
-      ScrollTrigger.create({
-        onUpdate: (self) => {
-          const velocity = self.getVelocity();
-          const skew = clamp(velocity / -1400);
-
-          if (Math.abs(skew) > Math.abs(proxy.skew)) {
-            proxy.skew = skew;
-            gsap.to(proxy, {
-              skew: 0,
-              duration: 0.5,
-              ease: "power2.out",
-              overwrite: true,
-              onUpdate: () => skewSetter(proxy.skew)
-            });
+        if (!cookieConsent) {
+          overlay.classList.remove("cookie-hidden");
+        } else {
+          try {
+            const consentObj = JSON.parse(cookieConsent);
+            applyConsent(consentObj);
+          } catch (e) {
+            console.error("Kunde inte läsa cookie consent", e);
           }
         }
+
+        function saveConsent(analytics, youtube) {
+          const consentObj = { necessary: true, analytics, youtube };
+          localStorage.setItem("userCookieConsent", JSON.stringify(consentObj));
+          overlay.classList.add("cookie-hidden");
+          applyConsent(consentObj);
+        }
+
+        if (btnAcceptAll) btnAcceptAll.addEventListener("click", () => saveConsent(true, true));
+        if (btnSavePrefs) btnSavePrefs.addEventListener("click", () => {
+          const analyticsChecked = cbAnalytics ? cbAnalytics.checked : false;
+          const youtubeChecked = cbYoutube ? cbYoutube.checked : false;
+          saveConsent(analyticsChecked, youtubeChecked);
+        });
+
+        function applyConsent(consentObj) {
+          if (consentObj.analytics) console.log("Analytics godkänt");
+          if (consentObj.youtube) console.log("YouTube godkänt");
+        }
       });
+    </script>
 
-      gsap.set(".box", { y: 40, opacity: 0, scale: 0.97 });
+    <script>
+      function toggleProjectReadMore(section) {
+        const dots = document.getElementById("dots-" + section);
+        const moreText = document.getElementById("more-" + section);
+        const btnText = document.getElementById("myBtn-" + section) ||
+          document.getElementById("myBtn-" + section + "2");
 
-      ScrollTrigger.batch(".box", {
-        start: "top 88%",
-        once: false,
-        onEnter: (batch) => gsap.to(batch, {
-          opacity: 1,
-          y: 0,
-          scale: 1,
-          duration: 0.7,
-          stagger: 0.12,
-          ease: "power3.out",
-          overwrite: true
-        }),
-        onLeaveBack: (batch) => gsap.set(batch, {
-          opacity: 0,
-          y: 40,
-          scale: 0.97,
-          overwrite: true
-        })
-      });
+        if (!dots || !moreText || !btnText) return;
 
-      document.querySelectorAll("img").forEach((img) => {
-        img.addEventListener("load", () => ScrollTrigger.refresh(), { once: true });
-      });
+        if (dots.style.display === "none") {
+          dots.style.display = "inline";
+          btnText.textContent = "Läs mer";
+          moreText.style.display = "none";
+        } else {
+          dots.style.display = "none";
+          btnText.textContent = "Läs mindre";
+          moreText.style.display = "inline";
+        }
+      }
+    </script>
 
-      document.querySelectorAll("video").forEach((video) => {
-        video.addEventListener("loadedmetadata", () => ScrollTrigger.refresh(), { once: true });
-      });
+    <script>
+      (() => {
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      window.addEventListener("load", () => {
-        ScrollTrigger.refresh();
-      });
-    }
+        function loadScript(src) {
+          return new Promise((resolve, reject) => {
+            const script = document.createElement('script');
+            script.src = src;
+            script.onload = resolve;
+            script.onerror = () => reject(new Error(`Could not load script: ${src}`));
+            document.head.appendChild(script);
+          });
+        }
 
-    window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
-    if (typeof formspree === "function") {
-      formspree("initForm", { formElement: "#my-form", formId: "xojzoydw" });
-    }
-  });
-</script>
+        function loadStylesheet(href) {
+          return new Promise((resolve, reject) => {
+            const stylesheet = document.createElement('link');
+            stylesheet.rel = 'stylesheet';
+            stylesheet.href = href;
+            stylesheet.media = 'print';
+            stylesheet.onload = () => {
+              stylesheet.media = 'all';
+              resolve();
+            };
+            stylesheet.onerror = () => reject(new Error(`Could not load stylesheet: ${href}`));
+            document.head.appendChild(stylesheet);
+          });
+        }
 
-<!-- Egna skript -->
-<script src="/assets/js/app.js"></script>
-<script src="/assets/js/video-controls.js"></script>
-</body>
+        function observeNear(element, callback, rootMargin = '200px') {
+          if (!element) return;
+          if (!('IntersectionObserver' in window)) {
+            callback();
+            return;
+          }
+
+          const observer = new IntersectionObserver((entries) => {
+            if (entries.some((entry) => entry.isIntersecting)) {
+              observer.disconnect();
+              callback();
+            }
+          }, { rootMargin });
+          observer.observe(element);
+        }
+
+        const initializeAos = () => {
+          Promise.all([
+            loadStylesheet('https://unpkg.com/aos@next/dist/aos.css'),
+            loadScript('https://unpkg.com/aos@next/dist/aos.js')
+          ])
+            .then(() => {
+              if (!window.AOS) throw new Error('AOS did not initialize.');
+              window.AOS.init();
+            })
+            .catch((error) => console.error('Could not initialize scroll animations.', error));
+        };
+
+        const animatedElements = document.querySelectorAll('[data-aos]');
+        if (animatedElements.length) {
+          if (!('IntersectionObserver' in window)) {
+            initializeAos();
+          } else {
+            const aosObserver = new IntersectionObserver((entries) => {
+              if (entries.some((entry) => entry.isIntersecting)) {
+                aosObserver.disconnect();
+                initializeAos();
+              }
+            }, { rootMargin: '200px' });
+            animatedElements.forEach((element) => aosObserver.observe(element));
+          }
+        }
+
+        if (!reducedMotion) {
+          document.querySelectorAll('.video-wrapper video').forEach((video) => {
+            const wrapper = video.closest('.video-wrapper');
+            if (!wrapper) return;
+            video.muted = true;
+            video.playsInline = true;
+
+            const observer = new IntersectionObserver(([entry]) => {
+              if (entry.isIntersecting) {
+                video.play().catch((error) => {
+                  if (error.name !== 'AbortError') {
+                    console.error('Could not play an in-view video.', error);
+                  }
+                });
+              } else {
+                video.pause();
+                video.currentTime = 0;
+              }
+            }, { threshold: 0.5 });
+            observer.observe(wrapper);
+          });
+
+          let gsapLoading;
+          const loadGsap = () => {
+            if (gsapLoading) return;
+            gsapLoading = loadScript('https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js')
+              .then(() => loadScript('https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js'))
+              .then(() => loadScript('https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollSmoother.min.js'))
+              .then(() => {
+                if (!window.gsap || !window.ScrollTrigger || !window.ScrollSmoother) {
+                  throw new Error('GSAP scroll plugins did not initialize.');
+                }
+
+                gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
+                ScrollSmoother.create({
+                  wrapper: '#smooth-wrapper',
+                  content: '#smooth-content',
+                  smooth: 1,
+                  effects: true,
+                  smoothTouch: 0.1
+                });
+
+                if (document.querySelector('.skewElem')) {
+                  gsap.set('.skewElem', { transformOrigin: 'right center', force3D: true });
+                  const proxy = { skew: 0 };
+                  const skewSetter = gsap.quickSetter('.skewElem', 'skewY', 'deg');
+                  const clamp = gsap.utils.clamp(-20, 20);
+
+                  ScrollTrigger.create({
+                    onUpdate: (self) => {
+                      const skew = clamp(self.getVelocity() / -300);
+                      if (Math.abs(skew) > Math.abs(proxy.skew)) {
+                        proxy.skew = skew;
+                        gsap.to(proxy, {
+                          skew: 0,
+                          duration: 0.6,
+                          ease: 'power2.in',
+                          overwrite: true,
+                          onUpdate: () => skewSetter(proxy.skew)
+                        });
+                      }
+                    }
+                  });
+                }
+
+                if (document.querySelector('.box')) {
+                  gsap.set('.box', { y: 60, opacity: 0, scale: 0.95 });
+                  ScrollTrigger.batch('.box', {
+                    start: 'top 85%',
+                    onEnter: (batch) => gsap.to(batch, {
+                      opacity: 1,
+                      y: 0,
+                      scale: 1,
+                      duration: 0.8,
+                      stagger: 0.15,
+                      ease: 'power3.inOut',
+                      overwrite: true
+                    })
+                  });
+                }
+              })
+              .catch((error) => console.error('Could not initialize smooth scrolling.', error));
+          };
+
+          window.addEventListener('scroll', loadGsap, { once: true, passive: true });
+          if (window.scrollY > 0) loadGsap();
+
+          const footerCanvas = document.getElementById('footer-wave');
+          observeNear(footerCanvas, () => {
+            loadScript('https://cdnjs.cloudflare.com/ajax/libs/paper.js/0.12.17/paper-full.min.js')
+              .then(() => fetch('/assets/js/footer-wave.js'))
+              .then((response) => {
+                if (!response.ok) throw new Error(`Could not load footer animation: ${response.status}`);
+                return response.text();
+              })
+              .then((code) => {
+                if (!window.paper?.PaperScope || !window.paper.PaperScript) {
+                  throw new Error('Paper.js did not initialize.');
+                }
+                const scope = new paper.PaperScope();
+                scope.setup(footerCanvas);
+                paper.PaperScript.execute(code, scope, {
+                  url: new URL('/assets/js/footer-wave.js', window.location.href).href
+                });
+              })
+              .catch((error) => console.error('Could not initialize the footer animation.', error));
+          }, '300px');
+        }
+
+        const form = document.getElementById('my-form');
+        observeNear(form, () => {
+          loadScript('https://unpkg.com/@formspree/ajax@1')
+            .then(() => {
+              if (typeof window.formspree !== 'function') {
+                throw new Error('Formspree did not initialize.');
+              }
+              window.formspree('initForm', { formElement: '#my-form', formId: 'xojzoydw' });
+            })
+            .catch((error) => console.error('Could not initialize the contact form.', error));
+        }, '400px');
+      })();
+    </script>
+  </body>
 </html>

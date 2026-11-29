@@ -114,10 +114,9 @@ med fokus på digitala upplevelser och varumärkesidentitet.</p>
         </div>
         <div class="section-content">
           <ul class="proj-role-desc">
-            <li>Jag är ena halvan av designduon Studio Matiam</li>
-            <li>En startup under utveckling med devisen "Orimlig Gestaltning"</li>
+            <li>Medgrundare till nystartad designstudio med devisen: ‘orimlig gestaltning’. </li>
+<li>Ett projekt under utveckling. </li>           
           </ul>
-
           <div class="proj-gallery" id="studiomatiam">
             <div class="img-wrapper skewElem box">
               <img src="/assets/img/studio-matiam_1080*1080.png" class="bg-white" loading="lazy" decoding="async" width="640" height="640" alt="Studio Matiam - Logotyp">
@@ -474,12 +473,12 @@ med fokus på digitala upplevelser och varumärkesidentitet.</p>
 
       const proxy = { skew: 0 };
       const skewSetter = gsap.quickSetter(".skewElem", "skewY", "deg");
-      const clamp = gsap.utils.clamp(-20, 20);
+      const clamp = gsap.utils.clamp(-5, 5);
 
       ScrollTrigger.create({
         onUpdate: (self) => {
           const velocity = self.getVelocity();
-          const skew = clamp(velocity / -300);
+          const skew = clamp(velocity / -900);
 
           if (Math.abs(skew) > Math.abs(proxy.skew)) {
             proxy.skew = skew;

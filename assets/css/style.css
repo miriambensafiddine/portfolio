@@ -28,7 +28,7 @@
 
 h1 {
   font-family: var(--font-headings);
-  font-variation-settings: 'wght' 600;
+  font-variation-settings: 'wght' 500;
   font-size: var(--text-h1);
   letter-spacing: -0.05em;
   text-transform: uppercase;
@@ -41,6 +41,9 @@ h2 {
   font-size: var(--text-h2);
   text-transform: none;
   margin: 0;
+}
+h3, h4{
+  font-variation-settings: 'wght' 400;
 }
 
 p {

@@ -192,7 +192,7 @@ header {
   display: flex;
   flex-flow: row wrap;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   list-style: none;
   margin-top: 24px;
 }

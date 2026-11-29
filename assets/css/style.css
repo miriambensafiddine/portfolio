@@ -135,28 +135,28 @@ ul {
 .section-header h2 {
   font-family: var(--font-headings);
   font-variation-settings: 'wght' 500;
-  font-size: 1rem;
+  font-size: .9rem;
   color: #000;
   text-transform: uppercase;
   padding: 0;
   margin: 0 0 0 1rem;
 }
 
-h3 {
+.section-header h3 {
   display: block;
   font-variation-settings: 'wght' 600;
-  font-size: var(--text-h3);
-  
-  margin: 0;
+  font-size: 1rem;
+  margin-left: 1rem;
 }
 
-h4 {
+.section-header h4 {
   display: block;
   font-variation-settings: 'wght' 600;
-  font-size: var(--text-h4);
+ font-size: 1rem;
+  margin-left: 1rem;
   text-align: left;
   
-  margin: 0;
+ 
   text-transform: uppercase;
 }
 
